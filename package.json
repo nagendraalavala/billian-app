@@ -1,12 +1,25 @@
 {
   "name": "billian-app",
   "version": "1.0.0",
-  "main": "index.ts",
+  "main": "expo-router/entry",
   "dependencies": {
+    "@expo/vector-icons": "^14.1.0",
+    "@react-native-async-storage/async-storage": "^2.1.2",
+    "@reduxjs/toolkit": "^2.8.2",
     "expo": "~56.0.9",
+    "expo-constants": "~18.0.3",
+    "expo-font": "~14.0.0",
+    "expo-haptics": "~15.0.0",
+    "expo-linear-gradient": "~15.0.0",
+    "expo-linking": "~7.0.5",
+    "expo-router": "~5.0.5",
     "expo-status-bar": "~56.0.4",
     "react": "19.2.3",
-    "react-native": "0.85.3"
+    "react-native": "0.85.3",
+    "react-native-safe-area-context": "~5.4.0",
+    "react-native-screens": "~4.11.1",
+    "react-redux": "^9.2.0",
+    "socket.io-client": "^4.8.3"
   },
   "devDependencies": {
     "@types/react": "~19.2.2",
@@ -16,7 +29,8 @@
     "start": "expo start",
     "android": "expo start --android",
     "ios": "expo start --ios",
-    "web": "expo start --web"
+    "web": "expo start --web",
+    "lint": "npx tsc --noEmit"
   },
   "private": true
 }
